@@ -1,0 +1,5 @@
+name=input("What is your name? ")
+school=input("What is your school? ")
+age=input("How old are you? ")
+country=input("What country are you in? ")
+print("Your name is", name + ". You go to", school +". Your age is", age +". You live in", country +".")
